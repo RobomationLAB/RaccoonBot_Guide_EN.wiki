@@ -5,7 +5,7 @@
 ### [RaccoonBot](RaccoonBot)
 
 - [Overview](RaccoonBot#raccoonbot-overview)
-- [Structure](RaccoonBot#raaccoonbot-structure)
+- [Structure](RaccoonBot#raccoonbot-structure)
 - [Components](RaccoonBot#raccoonbot-components)
 - [Precautions](RaccoonBot#precautions)
 
