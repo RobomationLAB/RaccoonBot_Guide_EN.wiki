@@ -4,14 +4,14 @@
 
 ### [RaccoonBot](RaccoonBot)
 
-- [Overview](RaccoonBot#overview)
-- [Structure](RaccoonBot#structure)
-- [Components](RaccoonBot#components)
+- [Overview](RaccoonBot#raccoonbot-overview)
+- [Structure](RaccoonBot#raaccoonbot-structure)
+- [Components](RaccoonBot#raccoonbot-components)
 - [Precautions](RaccoonBot#precautions)
 
 ### [How To Use](How-To-Use)
 
-- [Installation](How-To-Use#installation)
+- [Installation](How-To-Use#raccoonbot-installation)
 - [Modes and States](How-To-Use#modes-and-states)
 - [Interface](How-To-Use#interface)
 - [Button Input](How-To-Use#button-input)
@@ -25,14 +25,14 @@
 
 - [End-Effector](Additional-Devices#end-effector)
 - [Finger Gripper](Additional-Devices#finger-gripper)
-- [Peripheral Devices](Additional-Devices#peripheral-devices)
+- [Peripheral Device](Additional-Devices#peripheral-device)
 - [Conveyor](Additional-Devices#conveyor)
 
 ### [Unplugged Coding](Unplugged-Coding)
 
 - [Unplugged Mode](Unplugged-Coding#unplugged-mode)
 - [Teaching & Playback](Unplugged-Coding#teaching--playback)
-- [Load Actions from Internal Memory](Unplugged-Coding#load-actions-from-internal-memory)
+- [Load Saved Motions from Internal Memory](Unplugged-Coding#load-saved-motions-from-internal-memory)
 - [Auto Leveling Function](Unplugged-Coding#auto-leveling-function)
 
 ### [Plugged Coding](Plugged-Coding)
