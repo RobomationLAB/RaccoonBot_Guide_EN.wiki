@@ -76,7 +76,7 @@ You can grant web serial port permission for Mini Dongle+ as follows.<br>
 <img src="https://github.com/user-attachments/assets/f8f26afe-60fd-4f99-895a-a10cdbc4fd69" width="80%"><br>
 <br>
 2. From the list that appears on the screen, select the Mini Dongle+ you want to connect to, and click the <span style="color:cyan;">Connect</span> button.<br>
-<img src="https://github.com/user-attachments/assets/e6dbe48c-540a-41bd-9c2d-6f6d0336a1d8" width="35%"><br>
+<img src="https://github.com/user-attachments/assets/2af58c74-fe75-4b34-bcc7-99eff4f77c01" width="40%"><br>
 <br>
 3. The screen refreshes, and you can now connect and use RaccoonBot and Mini Dongle+ in Block Composer.<br>
 <br>
