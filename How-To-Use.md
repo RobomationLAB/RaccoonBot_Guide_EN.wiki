@@ -110,7 +110,7 @@ Button input operates in three ways: Click, Double Click, and Long Click.<br>
 |:----------|:---------------------|:------|
 | Click | Play / stop taught motions | Playback |
 | Double Click | Repeat taught motions continuously | Playback |
-| Long Click | Save taught motions to RaccoonBot | |
+| Long Click | Save taught motions to internal memory of RaccoonBot | |
 
 ## 3. Delete Button
 | Input Type | Function Description | Notes |
