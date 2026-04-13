@@ -102,7 +102,7 @@ Button input operates in three ways: Click, Double Click, and Long Click.<br>
 |:----------|:---------------------|:------|
 | Click | Turn on RaccoonBot | When the power is off |
 | Click | Stop all motions and move to Home | When the power is on |
-| Double Click | Disabled | |
+| Double Click | - | |
 | Long Click | Turn off RaccoonBot | |
 
 ## 2. Play Button
@@ -116,7 +116,7 @@ Button input operates in three ways: Click, Double Click, and Long Click.<br>
 | Input Type | Function Description | Notes |
 |:----------|:---------------------|:------|
 | Click | Delete the most recently taught motion | |
-| Double Click | Disabled | |
+| Double Click | - | |
 | Long Click | Delete all taught motions | |
 
 
