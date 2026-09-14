@@ -10,12 +10,12 @@ This document provides essential **information, precautions, and instructions** 
 
 You can select the desired help topic from the **Table of Contents** in the right sidebar to explore RaccoonBot’s features, settings, and operating principles step by step.
 
-If you are using RobomationLAB for coding, please also refer to the [**RobomationLAB User Guide WiKi**](https://github.com/RobomationLAB/User_Guide/wiki).
+If you are using RobomationLAB for coding, please also refer to the [**RobomationLAB User Guide**](https://docs.robomationlab.com).
 
 If you would like to start coding immediately, click the link below.  
 🧩 [**RobomationLAB**](https://robomationlab.com/)
 
-<br><br>
+<br>
 
 
 > The information contained in this manual is subject to change without prior notice, and Robomation assumes no responsibility for such changes.  
