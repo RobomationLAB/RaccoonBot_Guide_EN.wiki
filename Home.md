@@ -13,7 +13,7 @@ You can select the desired help topic from the **Table of Contents** in the righ
 If you are using RobomationLAB for coding, please also refer to the [**RobomationLAB User Guide**](https://docs.robomationlab.com).
 
 If you would like to start coding immediately, click the link below.  
-🧩 [**RobomationLAB**](https://robomationlab.com/)
+🧩 [**RobomationLAB**](https://blockcomposer.robomationlab.com/)
 
 <br>
 
