@@ -25,7 +25,7 @@ In addition, optimized interfaces and various example contents allow more effici
 
 ## Block Composer
 
-### [Block Composer](https://robomationlab.com/BlockComposer/) is a tool that allows users to easily and quickly control our robots through block coding and learn the fundamentals of robot control.
+### [Block Composer](https://blockcomposer.robomationlab.com) is a tool that allows users to easily and quickly control our robots through block coding and learn the fundamentals of robot control.
 - Optimized authoring environment for Physical Computing  
 - Easy Coding for beginners using Drag & Drop blocks  
 - Learning Environment without syntax errors from basic concepts  
